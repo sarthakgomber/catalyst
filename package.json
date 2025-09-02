@@ -1,0 +1,21 @@
+{
+  "name": "catalyst",
+  "version": "1.0.0",
+  "description": "a project management application for students",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "backend",
+    "api",
+    "creation",
+    "solid",
+    "frontend"
+  ],
+  "author": "sarthak gomber",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
